@@ -115,22 +115,9 @@
     {
         "date": "2026-12-22",
         "title": "Three Papers Accepted at ICLR!",
-        "summary": "Congratulations to our lab members and collaborators on the acceptance of three papers at the International Conference on Learning Representations (ICLR)! Check out the papers below!",
+        "summary": "Congratulations to our lab members and collaborators on the acceptance of three papers at the International Conference on Learning Representations (ICLR)!<br><br><a href='https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8ck0k_UAAAAJ&sortby=pubdate&citation_for_view=8ck0k_UAAAAJ:Azgs6IHzeyYC' target='_blank' rel='noopener noreferrer' style='color:#2563eb;text-decoration:underline;'>Learning When Temporal Consistency Should Begin in Video Object-Centric Learning</a><br><br><a href='https://arxiv.org/pdf/2610.28502' target='_blank' rel='noopener noreferrer' style='color:#2563eb;text-decoration:underline;'>GazeLens</a><br><br><a href='https://arxiv.org/pdf/2606.28385' target='_blank' rel='noopener noreferrer' style='color:#2563eb;text-decoration:underline;'>RoboGaze: Evaluating Robot World Models via Structured Vision-Language Analysis</a>",
         "image": "news13.png",
-        "links": [
-            {
-                "label": "Learning When Temporal Consistency Should Begin in Video Object-Centric Learning",
-                "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8ck0k_UAAAAJ&sortby=pubdate&citation_for_view=8ck0k_UAAAAJ:Azgs6IHzeyYC"
-            },
-            {
-                "label": "GazeLens",
-                "url": "https://arxiv.org/pdf/2610.28502"
-            },
-            {
-                "label": "RoboGaze: Evaluating Robot World Models via Structured Vision-Language Analysis",
-                "url": "https://arxiv.org/pdf/2606.28385"
-            }
-        ]
+        "link": ""
     }
 
   ],
