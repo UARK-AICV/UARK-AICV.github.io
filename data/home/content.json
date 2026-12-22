@@ -111,6 +111,26 @@
         "summary":  "Congratulations to Minh Tran and coauthors on the acceptance of “REVEAL: Reconstructing Video Amodal Content via Language and Flow Guidance” for publication in Transactions on Machine Learning Research (TMLR)! REVEAL uses language and flow guidance to reconstruct amodal content in videos.",
         "image": "news12.png",
         "link": "https://uark-aicv.github.io/REVEAL/#"
+    },
+    {
+        "date": "2026-12-22",
+        "title": "Three Papers Accepted at ICLR!",
+        "summary": "Congratulations to our lab members and collaborators on the acceptance of three papers at the International Conference on Learning Representations (ICLR)! Check out the papers below.",
+        "image": "news13.png",
+        "links": [
+            {
+                "label": "Learning When Temporal Consistency Should Begin in Video Object-Centric Learning",
+                "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8ck0k_UAAAAJ&sortby=pubdate&citation_for_view=8ck0k_UAAAAJ:Azgs6IHzeyYC"
+            },
+            {
+                "label": "GazeLens",
+                "url": "https://arxiv.org/pdf/2610.28502"
+            },
+            {
+                "label": "RoboGaze: Evaluating Robot World Models via Structured Vision-Language Analysis",
+                "url": "https://arxiv.org/pdf/2606.28385"
+            }
+        ]
     }
 
   ],
