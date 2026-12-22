@@ -65,8 +65,24 @@ function renderNewsCarousel(sortedNews) {
                     <p class="text-sm font-medium text-gray-600 uppercase mb-2">${new Date(item.date).toLocaleDateString('en-US', dateOptions)}</p>
                     <h3 class="text-2xl font-bold text-gray-900 mb-2">${item.title}</h3>
                     <p class="text-gray-700">${item.summary}</p>
-                    ${item.link ? `
-                        <a href="${item.link}" target="_blank" class="text-blue-600 hover:underline font-medium mt-3 inline-block">
+                    ${Array.isArray(item.links) && item.links.length > 0 ? `
+                        <ul class="mt-3 space-y-2">
+                            ${item.links.map(link => `
+                                <li>
+                                    <a href="${link.url}"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-blue-600 hover:underline font-medium">
+                                        ${link.label} &rarr;
+                                    </a>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    ` : item.link ? `
+                        <a href="${item.link}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-blue-600 hover:underline font-medium mt-3 inline-block">
                             Read more &rarr;
                         </a>
                     ` : ''}
